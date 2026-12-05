@@ -5,7 +5,7 @@
 # The Debian variant is pinned explicitly because changing the C library
 # (bookworm <-> trixie <-> alpine) can change collation behaviour.
 # NEVER change the major version (16) without a dump/restore - see DOCS.md.
-FROM postgres:16.15-trixie
+FROM postgres:16.16-trixie
 
 ARG BUILD_VERSION=dev
 ARG BUILD_ARCH=amd64
